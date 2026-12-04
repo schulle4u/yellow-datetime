@@ -1,4 +1,4 @@
-# Datetime 0.9.0
+# Datetime 1.0.0
 
 Show date and time in your pages. Developed by Steffen Schultz.
 
@@ -41,8 +41,7 @@ Shared footer page with copyright notice:
 ---
 Title: Footer
 Status: shared
---- 
-Copyright &copy; 2013-[datetime Y] Datenstrom
+---
+Copyright &copy; 2013-[datetime Y] Steffen Schultz
 ```
 
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

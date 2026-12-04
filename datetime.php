@@ -2,7 +2,7 @@
 // Datetime extension, https://github.com/schulle4u/yellow-datetime
 
 class YellowDatetime {
-    const VERSION = "0.9.0";
+    const VERSION = "1.0.0";
     public $yellow;         // access to API
     
     // Handle initialisation

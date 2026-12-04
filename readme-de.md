@@ -1,4 +1,4 @@
-# Datetime 0.9.0
+# Datetime 1.0.0
 
 Datum und Uhrzeit in Seiten anzeigen. Entwickelt von Steffen Schultz.
 
@@ -41,8 +41,6 @@ Geteilte Footer-Seite mit Copyrighthinweis:
 ---
 Title: Footer
 Status: shared
---- 
-Copyright &copy; 2013-[datetime Y] Datenstrom
+---
+Copyright &copy; 2013-[datetime Y] Steffen Schultz
 ```
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).
