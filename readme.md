@@ -1,6 +1,6 @@
 # Datetime 1.0.0
 
-Show date and time in your pages. Developed by Steffen Schultz.
+Show date and time in your pages. Extension for Yellow. Developed by Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot"></p>
 

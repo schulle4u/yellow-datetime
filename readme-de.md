@@ -1,6 +1,6 @@
 # Datetime 1.0.0
 
-Datum und Uhrzeit in Seiten anzeigen. Entwickelt von Steffen Schultz.
+Datum und Uhrzeit in Seiten anzeigen. Erweiterung für Yellow. Entwickelt von Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto"></p>
 
